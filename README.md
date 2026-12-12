@@ -1,13 +1,13 @@
-# Hi there, I'm Abdi! 👋
+# Hi there, I'm Abdi! <img src="https://iam-weijie.github.io/wave/hand-emoji.svg" alt="Waving Hand" width="50" height="50">
 
 I am a Full-Stack Developer and QA Tester based in Ethiopia. I specialize in building robust web applications and ensuring they are bug-free and performant. 
 
 ### 🚀 About Me
-- 🔭 I’m currently working on maintaining my live e-commerce platform, **[ertale.com.et](https://ertale.com.et)**.
-- 💻 I have 2 years of hands-on experience in full-stack development, server management, and manual QA testing.
-- 🎓 I hold a BSc in Information Technology from Haramaya University (CGPA: 3.69).
-- 💡 I approach testing with a "developer's mindset" I know exactly where bugs hide because I build the apps myself.
-- 📫 How to reach me: at abdiwaldemikael@gmail.com or contact me on t.me/MrAbdiEl.
+-  I’m currently working on maintaining my live e-commerce platform, **[ertale.com.et](https://ertale.com.et)**.
+-  I have 2 years of hands-on experience in full-stack development, server management, and manual QA testing.
+-  I hold a BSc in Information Technology from Haramaya University (CGPA: 3.69).
+-  I approach testing with a "developer's mindset" I know exactly where bugs hide because I build the apps myself.
+-  How to reach me: at abdiwaldemikael@gmail.com or contact me on t.me/MrAbdiEl.
 
 ### 🛠️ Tech Stack & Skills
 **Frontend:** 
