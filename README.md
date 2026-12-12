@@ -1,4 +1,4 @@
-# Hi there, I'm Abdi! <img src="https://iam-weijie.github.io/wave/hand-emoji.svg" alt="Waving Hand" width="50" height="50">
+# Hi there, I'm Abdi! <img src="https://iam-weijie.github.io/wave/hand-emoji.svg" alt="Waving Hand" width="45" height="40">
 
 I am a Full-Stack Developer and QA Tester based in Ethiopia. I specialize in building robust web applications and ensuring they are bug-free and performant. 
 
